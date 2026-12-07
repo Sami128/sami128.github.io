@@ -92,9 +92,6 @@
   .project { padding: 1.75rem 0; border-bottom: 1px solid var(--line); }
   .project h3 { font-size: 1.375rem; line-height: 1.25; font-weight: 700; margin: 0 0 0.5rem; }
   .project p { margin: 0 0 0.9rem; max-width: 38rem; }
-  #summit-connect h4 { font-size: 1.0625rem; line-height: 1.4; margin: 1.5rem 0 0.5rem; }
-  #summit-connect ul { max-width: 38rem; margin: 0 0 0.9rem; padding-left: 1.25rem; }
-  #summit-connect li { margin-bottom: 0.65rem; }
   .meta { color: var(--muted); font-size: 0.95rem; margin: 0 0 1rem; }
   .open {
     display: inline-block;
@@ -137,29 +134,14 @@
     <article class="project" id="summit-connect">
       <h3>Summit Connect</h3>
       <p><strong>Retail Communication &amp; Acknowledgment Platform</strong></p>
-      <p>Summit Connect is a working AI-powered web application developed for Summit Retail Group, a fictional retail organization with five stores and approximately 200 employees, as part of the MangoApps Associate Product Manager, AI Builder take-home assignment.</p>
-
-      <h4>The Problem</h4>
-      <p>Frontline employees often miss important announcements because workplace communication is fragmented across text messages, printed notices, and meetings. Managers lack a reliable way to determine who has received, read, or acknowledged critical updates.</p>
-
-      <h4>The Solution</h4>
-      <p>I built a centralized communication platform with two connected experiences:</p>
-      <ul>
-        <li><strong>Manager Portal:</strong> Target announcements by region, store, department, or employee; require acknowledgment for critical updates; monitor responses and deadlines; and export acknowledgment reports.</li>
-        <li><strong>Employee Portal:</strong> View relevant announcements, confirm important updates, and ask an AI assistant to explain or summarize information before acknowledging.</li>
-        <li><strong>AI Assistant:</strong> Uses the OpenAI Responses API with retrieval-augmented generation (RAG), contextual conversation history, structured responses, and source-based fallback behavior.</li>
-      </ul>
-
-      <h4>Product Decisions</h4>
-      <p>The application balances two competing needs: managers require accountability for critical communications, while employees need a simple experience without excessive interruptions.</p>
-      <p>Acknowledgments are therefore optional for routine messages and required only for designated critical announcements.</p>
-
-      <h4>Technology</h4>
-      <p>React · TypeScript · Tailwind CSS · Cloudflare Workers · D1 Database · OpenAI Responses API</p>
-      <p>The publicly accessible prototype uses synthetic records for 200 fictional employees and managers across five stores. Role selection is provided for demonstration purposes.</p>
-      <p><strong>Development time:</strong> 2 hours, 40 minutes using Codex in VS Code for AI-assisted development.</p>
+      <p><strong>Problem.</strong> Summit Retail Group, a fictional retailer with five stores and about 200 employees, shares updates by text, printed notices and meetings. Important updates get missed, and managers can't tell who has seen them.</p>
+      <p><strong>Approach.</strong> I built a working web app where managers send targeted updates and associates read them on their phones. Only critical updates ask for confirmation, so managers get proof without adding noise for employees.</p>
+      <p><strong>Architecture.</strong> A React and TypeScript front end, server API routes, a Cloudflare D1 database, and an AI assistant that answers questions from the announcement's own text.</p>
+      <p><strong>Results.</strong> A live demo anyone can open, 136 automated tests passing across both editions, and an app-style layout on phones.</p>
+      <p><strong>Learning.</strong> A phone needs its own design, not a smaller desktop, so I rebuilt the phone view to work like an app.</p>
+      <p class="meta">First version built in 2 hours, 40 minutes with Codex in VS Code for the MangoApps Associate Product Manager, AI Builder take-home assignment. The full case study is in the GitHub README.</p>
       <a class="open" href="https://summit-connect.sami-ahmady.workers.dev/"><strong>Live Demo</strong></a>
-      <a class="open" href="https://github.com/Sami128/summit-connect">View source on GitHub</a>
+      <a class="open" href="https://github.com/Sami128/summit-connect">Case study and source on GitHub</a>
     </article>
 
     <article class="project">
