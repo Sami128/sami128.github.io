@@ -144,11 +144,17 @@
       <a class="open" href="https://github.com/Sami128/summit-connect">Case study and source on GitHub</a>
     </article>
 
-    <article class="project">
-      <h3><a href="https://seattle-wage-atlas.sami-ahmady-4595.chatgpt.site/">Seattle Wage Atlas</a></h3>
-      <p>An interactive dashboard of public Seattle-area wage data. It connects to the source data API, so the figures refresh on their own as new data is released.</p>
-      <p class="meta">Public wage data, live API connection, built with AI-assisted coding</p>
-      <a class="open" href="https://seattle-wage-atlas.sami-ahmady-4595.chatgpt.site/">Open the live dashboard</a>
+    <article class="project" id="seattle-wage-atlas">
+      <h3>Seattle Wage Atlas</h3>
+      <p><strong>Interactive Dashboard of City of Seattle Hourly Pay</strong></p>
+      <p><strong>Problem.</strong> The City of Seattle publishes about 14,500 employee pay entries as a raw table that few people will read, and comparing department averages is misleading.</p>
+      <p><strong>Approach.</strong> I profiled the data first, then built a dashboard that leads with one finding and offers four ways to test it, always showing group sizes.</p>
+      <p><strong>Architecture.</strong> A React app on Cloudflare with no database. One server route fetches live data from Seattle's open data API and checks it before anything is shown.</p>
+      <p><strong>Results.</strong> A live public dashboard covering 41 departments and 1,207 job titles, with 23 automated tests passing.</p>
+      <p><strong>Learning.</strong> A live data source can break without warning. When the city's API changed, I moved to the one it still supports and kept every data check.</p>
+      <p class="meta">Built with AI-assisted coding. The full case study is in the GitHub README.</p>
+      <a class="open" href="https://seattle-wage-atlas.sami-ahmady-4595.chatgpt.site/"><strong>Live Demo</strong></a>
+      <a class="open" href="https://github.com/Sami128/seattle-wage-atlas">Case study and source on GitHub</a>
     </article>
 
   </section>
