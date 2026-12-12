@@ -157,6 +157,19 @@
       <a class="open" href="https://github.com/Sami128/seattle-wage-atlas">Details and source on GitHub</a>
     </article>
 
+    <article class="project" id="outreach-engine">
+      <h3>Outreach Engine</h3>
+      <p><strong>AI Lead Research, Follow-Up Drafts and Competitor Briefs</strong></p>
+      <p><strong>Problem.</strong> A solo consultant has to follow up with every new lead and keep track of competitors each week. Both take hours, and generic AI drafts sound generic and can state facts the model never actually found.</p>
+      <p><strong>Approach.</strong> I built two AI agents that share one set of brand files: voice, offers and ideal client. The model writes and code verifies. Every draft is checked against the voice rules, and every research link must come from a real search result.</p>
+      <p><strong>Architecture.</strong> A static web page calls the Claude API from the visitor's browser with their own key. Claude researches with web search and returns structured output, and JavaScript checks send failures back for one fix.</p>
+      <p><strong>Results.</strong> A live demo with a recorded run anyone can open and a mode for their own data, 35 automated tests passing, and all 5 recorded drafts passing all 30 voice checks.</p>
+      <p><strong>Learning.</strong> A rule in a prompt is a request, not a guarantee, so I moved every checkable rule into code, where failures are visible and can be fixed.</p>
+      <p class="meta">Built with AI-assisted coding. It started as two Claude skills connected to Google Sheets and Gmail. The full project write-up is in the GitHub README.</p>
+      <a class="open" href="https://sami128.github.io/outreach-engine/"><strong>Live Demo</strong></a>
+      <a class="open" href="https://github.com/Sami128/outreach-engine">Details and source on GitHub</a>
+    </article>
+
   </section>
 
   <section aria-labelledby="llm">
