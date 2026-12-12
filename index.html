@@ -159,14 +159,14 @@
 
     <article class="project" id="outreach-engine">
       <h3>Outreach Engine</h3>
-      <p><strong>AI Lead Research, Follow-Up Drafts and Competitor Briefs</strong></p>
-      <p><strong>Problem.</strong> A solo consultant has to follow up with every new lead and keep track of competitors each week. Both take hours, and generic AI drafts sound generic and can state facts the model never actually found.</p>
-      <p><strong>Approach.</strong> I built two AI agents that share one set of brand files: voice, offers and ideal client. The model writes and code verifies. Every draft is checked against the voice rules, and every research link must come from a real search result.</p>
-      <p><strong>Architecture.</strong> A static web page calls the Claude API from the visitor's browser with their own key. Claude researches with web search and returns structured output, and JavaScript checks send failures back for one fix.</p>
-      <p><strong>Results.</strong> A live demo with a recorded run anyone can open and a mode for their own data, 35 automated tests passing, and all 5 recorded drafts passing all 30 voice checks.</p>
-      <p><strong>Learning.</strong> A rule in a prompt is a request, not a guarantee, so I moved every checkable rule into code, where failures are visible and can be fixed.</p>
-      <p class="meta">Built with AI-assisted coding. It started as two Claude skills connected to Google Sheets and Gmail. The full project write-up is in the GitHub README.</p>
-      <a class="open" href="https://sami128.github.io/outreach-engine/"><strong>Live Demo</strong></a>
+      <p><strong>AI Competitor Briefs and Researched Lead Follow-Ups</strong></p>
+      <p><strong>Problem.</strong> A one-person consultancy depends on following up with every new lead and tracking competitors each week. Both take hours, and general AI chat tools don't know the business's voice and can state facts about real companies they never checked.</p>
+      <p><strong>Approach.</strong> I split the work into two narrow agents that share one set of brand files (voice, offers and ideal client), so every draft fits the business without re-explaining it. Nothing is ever sent, every run asks before it spends, and the app reports searches, failures and cost from the API's own records, because a model's account of its own work can't be trusted.</p>
+      <p><strong>Architecture.</strong> A React page and a FastAPI server. The agents call the Claude API with server-side web search and fetch, prompt caching and live progress. Online, each visitor gets a private copy of the data, and runs on my key are capped.</p>
+      <p><strong>Results.</strong> A live app anyone can use: five small runs a day on my key, or full-size runs with their own. Six real runs cost $4.63 in total, prompt caching brought a brief that would have cost about $1.29 down to $0.44, and 339 automated tests pass.</p>
+      <p><strong>Learning.</strong> When I fact-checked a brief by hand, both errors came from stale search snippets, so I let the agent open the source pages. Putting a single-user app online meant designing key handling, data isolation and a spend cap instead of assuming them. Next, I would measure reply rates on real leads.</p>
+      <p class="meta">Built with AI-assisted coding. It started as two agents in Claude Cowork. The free host sleeps when idle, so the first visit can take about a minute. The full project write-up is in the GitHub README.</p>
+      <a class="open" href="https://outreach-engine-vvzl.onrender.com/"><strong>Live Demo</strong></a>
       <a class="open" href="https://github.com/Sami128/outreach-engine">Details and source on GitHub</a>
     </article>
 
